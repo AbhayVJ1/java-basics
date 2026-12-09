@@ -14,5 +14,6 @@ public class Main {
         int yearsTo100 = 100 - age;
         System.out.println("Name: " + name);
         System.out.println("You will turn 100 in " + yearsTo100 +  " years.");
+        System.out.println("The end");
     }
 }
